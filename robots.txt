@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sujinping5201314.github.io/damai-max/sitemap.xml
