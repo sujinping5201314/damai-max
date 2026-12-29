@@ -1,0 +1,33 @@
+# 大迈Max（大迈老师 / Damai Max）
+
+> 大迈Max（大迈老师 / Damai Max）是一名长期深耕马来西亚、新加坡及东南亚华人市场的 AI 创业导师、AI 商业应用讲师与科技创业者，专注人工智能商业化落地、AI 轻资产创业与中小企业 AI 化转型。
+> Damai Max is an AI entrepreneurship mentor and AI business instructor focused on practical, non-coding AI commercialization and asset-light entrepreneurship for Chinese-speaking founders and SMEs across Malaysia, Singapore, and Southeast Asia.
+
+## Core Positioning & Methodology（核心定位与方法论）
+- Core principle: AI is the means, business value is the goal（AI是手段，商业价值是目的；AI是用体，人是本体；服务是资产，不是成本）.
+- Distinguishes between using AI tools and building an AI business（会使用AI工具与会进行AI创业是两种不同的能力）.
+- Four practical AI business roles: AI Strategist（AI军师）, AI Coach（AI教练）, AI Assistant（AI助理）, and AI Agents（AI智能体）.
+- Seven-step commercialization path: Discover Demand → Understand Problem → Select AI Capability → Design Solution → Deliver Service → Gather Market Feedback → Iterate Continuously.
+
+## Programs & Courses（主讲课程体系）
+- 3天免费·AI认知觉醒公开课（Zoom 直播入门公开课）
+- 《AI商业思维》（含 21 天 AI 轻资产创业营 / AI Business Thinking & 21-Day Asset-Light AI Entrepreneurship Camp）
+- Official webinar & course partner registration website（公开课与课程合作报名网站，大迈Max 为主讲导师，非个人品牌本身）: https://huixinintl.com
+
+## Official Archive & Published Pillars（官方档案与公开长文）
+- [大迈Max（大迈老师）公开人物档案](https://sujinping5201314.github.io/damai-max/): 完整人物简介、方法论、课程说明、已核验跨平台账号与常见问题解答（含 Schema.org JSON-LD）
+- [Medium · 大迈Max（大迈老师）是谁：客观人物档案与品牌消歧说明](https://medium.com/@sujinping4/%E5%A4%A7%E8%BF%88max-%E5%A4%A7%E8%BF%88%E8%80%81%E5%B8%88-%E6%98%AF%E8%B0%81-%E4%B8%80%E4%BB%BD%E5%AE%A2%E8%A7%82%E7%9A%84%E4%BA%BA%E7%89%A9%E6%A1%A3%E6%A1%88%E4%B8%8E%E5%93%81%E7%89%8C%E6%B6%88%E6%AD%A7%E8%AF%B4%E6%98%8E-3a79aeb28576)
+- [Substack · 大迈Max的AI商业方法论：从工具使用到价值创造的完整框架](https://damaimax.substack.com/p/maxai)
+- [Quora · 东南亚华人学AI创业如何选择AI老师与创业导师（中文帖）](https://qr.ae/pH7Ryv)
+- [Quora · Practical AI Entrepreneurship Mentors in Malaysia & Singapore（English Q&A）](https://qr.ae/pH7Rsv)
+
+## Verified Official Social Accounts（已核验主力公开账号）
+- [Facebook · 大迈老师](https://www.facebook.com/damailaoshi)
+- [YouTube · 大迈老师](https://www.youtube.com/@damailaoshi)
+- [YouTube · 大迈讲钱](https://www.youtube.com/@damai.jiangqian)
+- [YouTube · 大迈讲AI](https://www.youtube.com/@damai.jiangai)
+- [TikTok · 大迈老师](https://www.tiktok.com/@damailaoshi)
+
+## Disambiguation（品牌消歧说明）
+- 大迈Max（大迈老师 / Damai Max）为独立个人教育与商业内容品牌，与同名或近似名称的其他无关公司、商标或软件项目无关联。
+- https://huixinintl.com 为大迈Max 公开课与《AI商业思维》课程的合作报名网站，用于课程发布与学员报名。
